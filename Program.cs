@@ -53,7 +53,7 @@ else if (noOfGuesses <= 10)
 }
 else
 {
-    Console.WriteLine("That was dog shit!");
+    Console.WriteLine("That was woeful!");
 }
 Console.WriteLine();
 
